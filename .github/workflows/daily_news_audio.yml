@@ -90,10 +90,13 @@ jobs:
       - name: 公開用ファイルをアップロード
         uses: actions/upload-pages-artifact@v4
         with:
+          name: github-pages-${{ github.run_attempt }}
           path: site
       - name: ニュースラジオ公開
         id: deployment
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: github-pages-${{ github.run_attempt }}
       - name: 公開内容の検証
         run: python scripts/verify_public.py
       - name: 番組ごとの更新結果
