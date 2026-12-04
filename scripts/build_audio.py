@@ -97,11 +97,57 @@ def read_today_script(page_id=None):
     return script
 
 
+def split_script(script: str, limit: int = 400):
+    chunks, current = [], ""
+    sentences = []
+    for paragraph in script.split("\n"):
+        pieces = [p for p in paragraph.replace("。", "。\n").split("\n") if p.strip()]
+        sentences.extend(pieces)
+    for sentence in sentences:
+        if len(current) + len(sentence) <= limit:
+            current += sentence
+        else:
+            if current:
+                chunks.append(current)
+            while len(sentence) > limit:
+                chunks.append(sentence[:limit])
+                sentence = sentence[limit:]
+            current = sentence
+    if current:
+        chunks.append(current)
+    return [c for c in chunks if c.strip()]
+
+
 async def save_mp3(script: str, path: Path, voice=None):
     voice = voice or os.environ.get("TTS_VOICE", "ja-JP-NanamiNeural")
     rate = os.environ.get("TTS_RATE", "+0%")
-    # edge-tts側が長文を分割して処理する。WindowsやEdge本体は不要。
-    await asyncio.wait_for(edge_tts.Communicate(script, voice=voice, rate=rate).save(str(path)), timeout=600)
+    # 長文を一括生成すると音声ストリームが途中で切れて失敗しやすいため、
+    # 文単位のチャンクに分割して生成し、失敗したチャンクだけ再試行して連結する。
+    chunks = split_script(script)
+    part_paths = []
+    try:
+        for index, chunk in enumerate(chunks):
+            part = path.with_name(f"{path.stem}.part{index}.mp3")
+            for attempt in range(4):
+                try:
+                    await asyncio.wait_for(
+                        edge_tts.Communicate(chunk, voice=voice, rate=rate).save(str(part)),
+                        timeout=180,
+                    )
+                    if part.stat().st_size < 2048:
+                        raise RuntimeError("音声チャンクが小さすぎます")
+                    break
+                except Exception:
+                    if attempt == 3:
+                        raise
+                    await asyncio.sleep(2 * (attempt + 1))
+            part_paths.append(part)
+        with open(path, "wb") as out:
+            for part in part_paths:
+                out.write(part.read_bytes())
+    finally:
+        for part in part_paths:
+            part.unlink(missing_ok=True)
     if path.stat().st_size < 8192:
         raise RuntimeError("音声ファイルが小さすぎます。音声生成が失敗した可能性があります")
 
