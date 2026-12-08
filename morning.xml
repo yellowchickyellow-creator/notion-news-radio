@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>車内ラジオ｜朝のニュース</title>
+    <link>https://yellowchickyellow-creator.github.io/notion-news-radio/</link>
+    <atom:link href="https://yellowchickyellow-creator.github.io/notion-news-radio/morning.xml" rel="self" type="application/rss+xml"/>
+    <description>毎日の重要ニュースと背景解説をお届けします。</description>
+    <language>ja</language>
+    <itunes:author>車内ラジオ</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:category text="News"/>
+    <itunes:image href="https://yellowchickyellow-creator.github.io/notion-news-radio/morning-cover.png"/>
+    <item>
+      <title>2026年12月8日｜朝のニュース</title>
+      <description>毎日の重要ニュースと背景解説をお届けします。</description>
+      <guid isPermaLink="false">notion-news-radio:morning:2026-12-08</guid>
+      <pubDate>Mon, 07 Dec 2026 21:09:00 GMT</pubDate>
+      <itunes:duration>400</itunes:duration>
+      <enclosure url="https://yellowchickyellow-creator.github.io/notion-news-radio/episodes/asa-20261208-fixed.mp3" length="9608909" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>2026年12月7日｜朝のニュース</title>
+      <description>毎日の重要ニュースと背景解説をお届けします。</description>
+      <guid isPermaLink="false">notion-news-radio:morning:2026-12-07</guid>
+      <pubDate>Sun, 06 Dec 2026 21:09:00 GMT</pubDate>
+      <itunes:duration>388</itunes:duration>
+      <enclosure url="https://yellowchickyellow-creator.github.io/notion-news-radio/episodes/asa-20261207-news.mp3" length="6204333" type="audio/mpeg"/>
+    </item>
+  </channel>
+</rss>
