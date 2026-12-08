@@ -10,6 +10,22 @@
     <itunes:summary>朝と夜の車内ニュースラジオ。朝版はニュース番組形式、夜版「夜のひとやすみ」は穏やかな締めくくりの番組です。</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>夜のひとやすみ 2026年12月8日</title>
+      <description>夜版「夜のひとやすみ」2026年12月8日放送分。帰宅後の切り替え習慣と、眠りの質を上げる工夫。</description>
+      <pubDate>Tue, 08 Dec 2026 18:50:00 +0900</pubDate>
+      <guid isPermaLink="true">https://yellowchickyellow-creator.github.io/notion-news-radio/episodes/yoru-20261208.mp3</guid>
+      <enclosure url="https://yellowchickyellow-creator.github.io/notion-news-radio/episodes/yoru-20261208.mp3" length="4536365" type="audio/mpeg"/>
+      <itunes:duration>6:26</itunes:duration>
+    </item>
+    <item>
+      <title>車内ニュースラジオ朝版 2026年12月8日</title>
+      <description>朝版ニュース 2026年12月8日放送分（BGM音量を上げ直した版）。九州の記録的大雨、中国軍機によるレーダー照射、所得連動型給付金、南部町議会・キャンプ場指定管理者、インフルエンザ流行、ノーベル化学賞など。</description>
+      <pubDate>Tue, 08 Dec 2026 06:09:00 +0900</pubDate>
+      <guid isPermaLink="true">https://yellowchickyellow-creator.github.io/notion-news-radio/episodes/asa-20261208-fixed.mp3</guid>
+      <enclosure url="https://yellowchickyellow-creator.github.io/notion-news-radio/episodes/asa-20261208-fixed.mp3" length="9608909" type="audio/mpeg"/>
+      <itunes:duration>6:40</itunes:duration>
+    </item>
+    <item>
       <title>夜のひとやすみ 2026年12月7日</title>
       <description>夜版「夜のひとやすみ」2026年12月7日放送分。穏やかで丁寧な語り口の、夜の締めくくり番組です。</description>
       <pubDate>Mon, 07 Dec 2026 18:50:00 +0900</pubDate>
