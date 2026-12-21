@@ -12,6 +12,78 @@
     <itunes:category text="News"/>
     <itunes:image href="https://yellowchickyellow-creator.github.io/notion-news-radio/morning-cover.png"/>
     <item>
+      <title>2026年12月17日｜朝のニュース</title>
+      <description>毎日の重要ニュースと背景解説をお届けします。</description>
+      <guid isPermaLink="false">notion-news-radio:morning:2026-12-17</guid>
+      <pubDate>Wed, 16 Dec 2026 21:09:00 GMT</pubDate>
+      <itunes:duration>409</itunes:duration>
+      <enclosure url="https://yellowchickyellow-creator.github.io/notion-news-radio/episodes/asa-20261217.mp3" length="6542971" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>2026年12月16日｜朝のニュース</title>
+      <description>毎日の重要ニュースと背景解説をお届けします。</description>
+      <guid isPermaLink="false">notion-news-radio:morning:2026-12-16</guid>
+      <pubDate>Tue, 15 Dec 2026 21:09:00 GMT</pubDate>
+      <itunes:duration>430</itunes:duration>
+      <enclosure url="https://yellowchickyellow-creator.github.io/notion-news-radio/episodes/asa-20261216.mp3" length="6875443" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>2026年12月15日｜朝のニュース</title>
+      <description>毎日の重要ニュースと背景解説をお届けします。</description>
+      <guid isPermaLink="false">notion-news-radio:morning:2026-12-15</guid>
+      <pubDate>Mon, 14 Dec 2026 21:09:00 GMT</pubDate>
+      <itunes:duration>421</itunes:duration>
+      <enclosure url="https://yellowchickyellow-creator.github.io/notion-news-radio/episodes/asa-20261215.mp3" length="6740045" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>2026年12月14日｜朝のニュース</title>
+      <description>毎日の重要ニュースと背景解説をお届けします。</description>
+      <guid isPermaLink="false">notion-news-radio:morning:2026-12-14</guid>
+      <pubDate>Sun, 13 Dec 2026 21:09:00 GMT</pubDate>
+      <itunes:duration>410</itunes:duration>
+      <enclosure url="https://yellowchickyellow-creator.github.io/notion-news-radio/episodes/asa-20261214.mp3" length="6563405" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>2026年12月13日｜朝のニュース</title>
+      <description>毎日の重要ニュースと背景解説をお届けします。</description>
+      <guid isPermaLink="false">notion-news-radio:morning:2026-12-13</guid>
+      <pubDate>Sat, 12 Dec 2026 21:09:00 GMT</pubDate>
+      <itunes:duration>416</itunes:duration>
+      <enclosure url="https://yellowchickyellow-creator.github.io/notion-news-radio/episodes/asa-20261213.mp3" length="4950749" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>2026年12月12日｜朝のニュース</title>
+      <description>毎日の重要ニュースと背景解説をお届けします。</description>
+      <guid isPermaLink="false">notion-news-radio:morning:2026-12-12</guid>
+      <pubDate>Fri, 11 Dec 2026 21:09:00 GMT</pubDate>
+      <itunes:duration>436</itunes:duration>
+      <enclosure url="https://yellowchickyellow-creator.github.io/notion-news-radio/episodes/asa-20261212.mp3" length="6976205" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>2026年12月11日｜朝のニュース</title>
+      <description>毎日の重要ニュースと背景解説をお届けします。</description>
+      <guid isPermaLink="false">notion-news-radio:morning:2026-12-11</guid>
+      <pubDate>Thu, 10 Dec 2026 21:09:00 GMT</pubDate>
+      <itunes:duration>441</itunes:duration>
+      <enclosure url="https://yellowchickyellow-creator.github.io/notion-news-radio/episodes/asa-20261211.mp3" length="7060242" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>2026年12月10日｜朝のニュース</title>
+      <description>毎日の重要ニュースと背景解説をお届けします。</description>
+      <guid isPermaLink="false">notion-news-radio:morning:2026-12-10</guid>
+      <pubDate>Wed, 09 Dec 2026 21:09:00 GMT</pubDate>
+      <itunes:duration>403</itunes:duration>
+      <enclosure url="https://yellowchickyellow-creator.github.io/notion-news-radio/episodes/asa-20261210.mp3" length="4779533" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>2026年12月9日｜朝のニュース</title>
+      <description>毎日の重要ニュースと背景解説をお届けします。</description>
+      <guid isPermaLink="false">notion-news-radio:morning:2026-12-09</guid>
+      <pubDate>Tue, 08 Dec 2026 21:09:00 GMT</pubDate>
+      <itunes:duration>387</itunes:duration>
+      <enclosure url="https://yellowchickyellow-creator.github.io/notion-news-radio/episodes/asa-20261209.mp3" length="4596149" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>2026年12月8日｜朝のニュース</title>
       <description>毎日の重要ニュースと背景解説をお届けします。</description>
       <guid isPermaLink="false">notion-news-radio:morning:2026-12-08</guid>

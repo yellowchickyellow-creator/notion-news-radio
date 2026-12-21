@@ -12,6 +12,78 @@
     <itunes:category text="Education"/>
     <itunes:image href="https://yellowchickyellow-creator.github.io/notion-news-radio/evening-cover.png"/>
     <item>
+      <title>2026年12月17日｜夜のひとやすみ</title>
+      <description>帰宅時に楽しむ生活と教養のラジオです。</description>
+      <guid isPermaLink="false">notion-news-radio:evening:2026-12-17</guid>
+      <pubDate>Wed, 16 Dec 2026 21:20:00 GMT</pubDate>
+      <itunes:duration>557</itunes:duration>
+      <enclosure url="https://yellowchickyellow-creator.github.io/notion-news-radio/episodes/yoru-20261217.mp3" length="8917171" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>2026年12月16日｜夜のひとやすみ</title>
+      <description>帰宅時に楽しむ生活と教養のラジオです。</description>
+      <guid isPermaLink="false">notion-news-radio:evening:2026-12-16</guid>
+      <pubDate>Tue, 15 Dec 2026 21:20:00 GMT</pubDate>
+      <itunes:duration>408</itunes:duration>
+      <enclosure url="https://yellowchickyellow-creator.github.io/notion-news-radio/episodes/yoru-20261216.mp3" length="6522163" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>2026年12月15日｜夜のひとやすみ</title>
+      <description>帰宅時に楽しむ生活と教養のラジオです。</description>
+      <guid isPermaLink="false">notion-news-radio:evening:2026-12-15</guid>
+      <pubDate>Mon, 14 Dec 2026 21:20:00 GMT</pubDate>
+      <itunes:duration>427</itunes:duration>
+      <enclosure url="https://yellowchickyellow-creator.github.io/notion-news-radio/episodes/yoru-20261215.mp3" length="6829901" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>2026年12月14日｜夜のひとやすみ</title>
+      <description>帰宅時に楽しむ生活と教養のラジオです。</description>
+      <guid isPermaLink="false">notion-news-radio:evening:2026-12-14</guid>
+      <pubDate>Sun, 13 Dec 2026 21:20:00 GMT</pubDate>
+      <itunes:duration>419</itunes:duration>
+      <enclosure url="https://yellowchickyellow-creator.github.io/notion-news-radio/episodes/yoru-20261214.mp3" length="6703305" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>2026年12月13日｜夜のひとやすみ</title>
+      <description>帰宅時に楽しむ生活と教養のラジオです。</description>
+      <guid isPermaLink="false">notion-news-radio:evening:2026-12-13</guid>
+      <pubDate>Sat, 12 Dec 2026 21:20:00 GMT</pubDate>
+      <itunes:duration>409</itunes:duration>
+      <enclosure url="https://yellowchickyellow-creator.github.io/notion-news-radio/episodes/yoru-20261213.mp3" length="6541901" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>2026年12月12日｜夜のひとやすみ</title>
+      <description>帰宅時に楽しむ生活と教養のラジオです。</description>
+      <guid isPermaLink="false">notion-news-radio:evening:2026-12-12</guid>
+      <pubDate>Fri, 11 Dec 2026 21:20:00 GMT</pubDate>
+      <itunes:duration>396</itunes:duration>
+      <enclosure url="https://yellowchickyellow-creator.github.io/notion-news-radio/episodes/yoru-20261212.mp3" length="6340301" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>2026年12月11日｜夜のひとやすみ</title>
+      <description>帰宅時に楽しむ生活と教養のラジオです。</description>
+      <guid isPermaLink="false">notion-news-radio:evening:2026-12-11</guid>
+      <pubDate>Thu, 10 Dec 2026 21:20:00 GMT</pubDate>
+      <itunes:duration>398</itunes:duration>
+      <enclosure url="https://yellowchickyellow-creator.github.io/notion-news-radio/episodes/yoru-20261211.mp3" length="6371021" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>2026年12月10日｜夜のひとやすみ</title>
+      <description>帰宅時に楽しむ生活と教養のラジオです。</description>
+      <guid isPermaLink="false">notion-news-radio:evening:2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 09:50:00 GMT</pubDate>
+      <itunes:duration>418</itunes:duration>
+      <enclosure url="https://yellowchickyellow-creator.github.io/notion-news-radio/episodes/yoru-20261210.mp3" length="6692045" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>2026年12月9日｜夜のひとやすみ</title>
+      <description>帰宅時に楽しむ生活と教養のラジオです。</description>
+      <guid isPermaLink="false">notion-news-radio:evening:2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 09:50:00 GMT</pubDate>
+      <itunes:duration>377</itunes:duration>
+      <enclosure url="https://yellowchickyellow-creator.github.io/notion-news-radio/episodes/yoru-20261209.mp3" length="4438085" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>2026年12月8日｜夜のひとやすみ</title>
       <description>帰宅時に楽しむ生活と教養のラジオです。</description>
       <guid isPermaLink="false">notion-news-radio:evening:2026-12-08</guid>
